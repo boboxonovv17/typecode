@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google qidiruvi (SEO) uchun asosiy teglar -->
+  <title>TYPECODE — Dasturchilar uchun qaramasdan kod yozish trenajyori</title>
+  <meta name="description" content="TYPECODE — dasturchilar uchun qaramasdan tez kod yozishni 0 dan o'rgatuvchi bepul onlayn klaviatura trenajyori. 40 ta baza darsi va 20 ta C++ amaliy darsi." />
+  <meta name="keywords" content="TYPECODE, qaramasdan yozish, tez yozish, klaviatura trenajyori, dasturchilar uchun yozish, C++ tez yozish, blind typing uzbek" />
+  <meta name="author" content="TYPECODE" />
+  <meta name="theme-color" content="#0b0719" />
+
+  <!-- Ijtimoiy tarmoqlarda ulashganda chiroyli chiqishi uchun -->
+  <meta property="og:title" content="TYPECODE — Qaramasdan kod yozing!" />
+  <meta property="og:description" content="Dasturchilar uchun 0 dan boshlab qaramasdan kod yozishni o'rgatadigan interaktiv sayt." />
+  <meta property="og:type" content="website" />
+
+  <!-- Dasturchilar shriftlari (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bizning dizayn faylimiz -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       1-SAHIFA: BOSH SAHIFA (LANDING — 3-VARIANT NEON USLUBI)
+       ========================================================= -->
+  <section id="view-landing" class="view active">
+    <header class="landing-nav">
+      <div class="brand-logo" id="logo-landing">
+        <span class="brand-text">TYPECODE</span>
+        <span class="brand-icon">&lt;&gt;</span>
+      </div>
+
+      <nav class="landing-links">
+        <button class="nav-link active-link" data-open-dash="lessons">Boshlash</button>
+        <button class="nav-link" data-open-dash="lessons">Darslar</button>
+        <button class="nav-link" data-open-dash="code">Kod rejimi</button>
+        <button class="nav-link" data-open-dash="speedtest">Tezlik testi</button>
+        <button class="btn-pill-white" id="btn-auth-landing">Kirish</button>
+      </nav>
+    </header>
+
+    <main class="landing-hero">
+      <!-- Chap tomon: Neon mexanik klaviatura (interaktiv) -->
+      <div class="hero-visual">
+        <span class="float-sym sym-1">{ }</span>
+        <span class="float-sym sym-2">[ ]</span>
+        <span class="float-sym sym-3">;</span>
+        <span class="float-sym sym-4">&lt;/&gt;</span>
+
+        <div class="hero-kb-tilt" id="hero-keyboard" aria-label="Interaktiv mexanik klaviatura">
+          <div class="hkb-row">
+            <span class="hkey">~</span><span class="hkey">1</span><span class="hkey">2</span><span class="hkey">3</span>
+            <span class="hkey">4</span><span class="hkey">5</span><span class="hkey">6</span><span class="hkey">7</span>
+            <span class="hkey">8</span><span class="hkey">9</span><span class="hkey">0</span><span class="hkey">-</span>
+            <span class="hkey">=</span><span class="hkey w-2">⌫</span>
+          </div>
+          <div class="hkb-row">
+            <span class="hkey w-15">Tab</span><span class="hkey">Q</span><span class="hkey">W</span><span class="hkey">E</span>
+            <span class="hkey">R</span><span class="hkey">T</span><span class="hkey">Y</span><span class="hkey">U</span>
+            <span class="hkey">I</span><span class="hkey">O</span><span class="hkey">P</span>
+            <span class="hkey magenta" data-hkey="[">[</span>
+            <span class="hkey magenta" data-hkey="]">]</span>
+            <span class="hkey w-15">\</span>
+          </div>
+          <div class="hkb-row">
+            <span class="hkey w-18">Caps</span>
+            <span class="hkey cyan" data-hkey="a">A</span>
+            <span class="hkey cyan" data-hkey="s">S</span>
+            <span class="hkey cyan" data-hkey="d">D</span>
+            <span class="hkey cyan" data-hkey="f">F</span>
+            <span class="hkey" data-hkey="g">G</span>
+            <span class="hkey" data-hkey="h">H</span>
+            <span class="hkey cyan" data-hkey="j">J</span>
+            <span class="hkey cyan" data-hkey="k">K</span>
+            <span class="hkey cyan" data-hkey="l">L</span>
+            <span class="hkey magenta" data-hkey=";">;</span>
+            <span class="hkey">'</span>
+            <span class="hkey magenta w-22" data-hkey="enter">Enter</span>
+          </div>
+          <div class="hkb-row">
+            <span class="hkey w-22">Shift</span><span class="hkey">Z</span><span class="hkey">X</span><span class="hkey">C</span>
+            <span class="hkey">V</span><span class="hkey">B</span><span class="hkey">N</span><span class="hkey">M</span>
+            <span class="hkey">,</span><span class="hkey">.</span>
+            <span class="hkey magenta" data-hkey="/">/</span>
+            <span class="hkey w-25">Shift</span>
+          </div>
+          <div class="hkb-row">
+            <span class="hkey w-15">Ctrl</span><span class="hkey">Alt</span>
+            <span class="hkey cyan w-space" data-hkey=" "></span>
+            <span class="hkey">Alt</span><span class="hkey w-15">Ctrl</span>
+          </div>
+        </div>
+        <p class="hero-kb-hint">Klaviaturangizda <code>A S D F J K L</code> tugmalarini bosib ko'ring</p>
+      </div>
+
+      <!-- O'ng tomon: Asosiy sarlavha va Boshlash tugmasi -->
+      <div class="hero-copy">
+        <h1>Qaramasdan kod yozing!<span class="blink-cursor">|</span></h1>
+        <p class="hero-sub">
+          Dasturchilar uchun maxsus 0 dan o'rgatuvchi trenajyor: 40 ta kodlash bazasi darsi va 20 ta real C++ amaliy mashqi.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-glow-main" id="btn-hero-start">Boshlash</button>
+          <button class="btn-outline-cyan" data-open-dash="code">C++ rejimi &lt;/&gt;</button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Pastki neon klaviatura to'lqinlari -->
+    <div class="landing-waves" aria-hidden="true">
+      <svg viewBox="0 0 1440 160" preserveAspectRatio="none">
+        <path class="wave-back" d="M0,120 L60,120 L75,90 L135,90 L150,120 L210,120 L225,80 L295,80 L310,120 L380,120 L395,95 L465,95 L480,120 L560,120 L575,75 L655,75 L670,120 L750,120 L765,92 L845,92 L860,120 L940,120 L955,82 L1035,82 L1050,120 L1130,120 L1145,96 L1225,96 L1240,120 L1320,120 L1335,85 L1410,85 L1440,120 L1440,160 L0,160 Z" />
+        <path class="wave-front" d="M0,135 L90,135 L108,105 L182,105 L200,135 L280,135 L298,100 L372,100 L390,135 L485,135 L503,110 L577,110 L595,135 L690,135 L708,98 L782,98 L800,135 L905,135 L923,108 L997,108 L1015,135 L1120,135 L1138,102 L1212,102 L1230,135 L1340,135 L1358,112 L1440,112 L1440,160 L0,160 Z" />
+      </svg>
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       2-SAHIFA: BOSHQARUV PANELI (DASHBOARD — 6 BO'LIMLI MENYU)
+       ========================================================= -->
+  <section id="view-dashboard" class="view">
+    <header class="dash-topbar">
+      <div class="dash-top-left">
+        <div class="brand-logo clickable" id="btn-go-landing" title="Bosh sahifaga qaytish">
+          <span class="brand-icon">&lt;&gt;</span>
+          <span class="brand-text">TYPECODE</span>
+        </div>
+
+        <div class="dash-stats-strip">
+          <span class="stat-chip">🏆 <strong id="dash-xp">0</strong> Xol</span>
+          <span class="stat-chip">📈 <strong id="dash-progress">0</strong>% Jarayon</span>
+          <span class="stat-chip">⚡ <strong id="dash-wpm">0</strong> WPM</span>
+        </div>
+      </div>
+
+      <div class="dash-top-right" id="dash-user-controls">
+        <button class="btn-outline-cyan sm" id="btn-register-dash">Ro'yxatdan o'tish</button>
+        <button class="btn-pill-white sm" id="btn-login-dash">Kirish</button>
+      </div>
+    </header>
+
+    <div class="dash-layout">
+      <!-- Chap vertikal menyu (6 ta bo'lim) -->
+      <aside class="dash-sidebar" aria-label="Asosiy menyu">
+        <div class="sidebar-group">
+          <button class="side-btn active" data-tab="lessons" title="Darsliklar (40 ta baza darsi)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+            <span>Darsliklar</span>
+          </button>
+
+          <button class="side-btn" data-tab="code" title="Kod rejimi (20 ta C++ darsi)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+              <line x1="14" y1="4" x2="10" y2="20"></line>
+            </svg>
+            <span>Kod rejimi</span>
+          </button>
+
+          <button class="side-btn" data-tab="stats" title="Statistika va xatolar tahlili">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            <span>Statistika</span>
+          </button>
+        </div>
+
+        <div class="sidebar-divider"></div>
+
+        <div class="sidebar-group">
+          <button class="side-btn" data-tab="speedtest" title="Tezlik testi (30s / 60s)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="13" r="8"></circle>
+              <polyline points="12 9 12 13 15 15"></polyline>
+              <line x1="9" y1="2" x2="15" y2="2"></line>
+            </svg>
+            <span>Tezlik testi</span>
+          </button>
+
+          <button class="side-btn" data-tab="achievements" title="Yutuqlar va nishonlar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9H4a2 2 0 0 1-2-2V5h4"></path>
+              <path d="M18 9h2a2 2 0 0 0 2-2V5h-4"></path>
+              <path d="M6 4h12v6a6 6 0 0 1-12 0V4z"></path>
+              <line x1="12" y1="16" x2="12" y2="20"></line>
+              <line x1="8" y1="20" x2="16" y2="20"></line>
+            </svg>
+            <span>Yutuqlar</span>
+          </button>
+        </div>
+
+        <div class="sidebar-bottom">
+          <button class="side-btn" data-tab="settings" title="Sozlamalar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+            <span>Sozlamalar</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Asosiy kontent maydoni -->
+      <main class="dash-main">
+
+        <!-- 1-TAB: DARSLIKLAR (40 TA CHUQURLASHTIRILGAN BAZA DARSI) -->
+        <div id="tab-lessons" class="dash-tab active">
+          <!-- Darajani aniqlash testi kartochkasi -->
+          <div class="placement-card">
+            <div class="placement-icon">🗺️</div>
+            <div class="placement-body">
+              <h2>Qayerdan boshlashni bilish uchun darajangizni aniqlang.</h2>
+              <p>Tezligingiz 35 WPM dan yuqori bo'lsa, asosiy bosqichlar avtomatik ochiladi.</p>
+              <button class="btn-outline-cyan" id="btn-placement-test">Testni boshlash</button>
+            </div>
+          </div>
+
+          <!-- 40 ta dars bo'limlar bo'yicha JS orqali chiziladi -->
+          <div id="lessons-sections"></div>
+        </div>
+
+        <!-- 2-TAB: KOD REJIMI (20 TA C++ DARSI) -->
+        <div id="tab-code" class="dash-tab">
+          <div class="tab-header-card">
+            <div>
+              <span class="badge-magenta">2-MODUL • C++</span>
+              <h2>C++ dasturchilari uchun maxsus belgilar va real kod</h2>
+              <p>Qavslar <code>{} [] () &lt;&gt;</code>, operatorlar va real C++ algoritmlarini qaramasdan yozishni mashq qiling.</p>
+            </div>
+          </div>
+          <div id="cpp-sections"></div>
+        </div>
+
+        <!-- 3-TAB: STATISTIKA -->
+        <div id="tab-stats" class="dash-tab">
+          <h2 class="section-heading">Sizning statistikangiz</h2>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-label">O'rtacha tezlik</span>
+              <strong class="stat-value cyan-text" id="stat-avg-wpm">0 WPM</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">O'rtacha aniqlik</span>
+              <strong class="stat-value" id="stat-avg-acc">0%</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Tugallangan darslar</span>
+              <strong class="stat-value" id="stat-done-count">0 / 60</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Umumiy ball</span>
+              <strong class="stat-value magenta-text" id="stat-total-xp">0 Xol</strong>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>Eng ko'p xato qilingan tugmalar</h3>
+            <div id="weak-keys-list" class="weak-keys-wrap">
+              <p class="muted">Hali ma'lumot yo'q. Kamida bitta darsni yakunlang.</p>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>So'nggi natijalar</h3>
+            <div id="history-list" class="history-list">
+              <p class="muted">Hali darslar bajarilmagan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-TAB: TEZLIK TESTI (30s / 60s) -->
+        <div id="tab-speedtest" class="dash-tab">
+          <div class="speedtest-header">
+            <div>
+              <h2 class="section-heading">Tezkor kod yozish testi</h2>
+              <p class="muted">Vaqt ichida dasturlash kalit so'zlarini qanchalik tez va aniq yozishingizni tekshiring.</p>
+            </div>
+            <div class="time-selector">
+              <button class="time-btn active" data-seconds="30">30 soniya</button>
+              <button class="time-btn" data-seconds="60">60 soniya</button>
+            </div>
+          </div>
+
+          <div class="st-metrics">
+            <div class="st-pill">⏱️ <strong id="st-timer">30</strong>s</div>
+            <div class="st-pill">⚡ <strong id="st-wpm">0</strong> WPM</div>
+            <div class="st-pill">🎯 <strong id="st-acc">100</strong>%</div>
+            <button class="btn-outline-cyan sm" id="st-restart">↻ Qayta boshlash</button>
+          </div>
+
+          <div class="typing-card speedtest-box" id="st-text-box" tabindex="0"></div>
+          <p class="muted center-text">Yozishni boshlash uchun istalgan harfni bosing...</p>
+        </div>
+
+        <!-- 5-TAB: YUTUQLAR -->
+        <div id="tab-achievements" class="dash-tab">
+          <h2 class="section-heading">Yutuqlar va nishonlar</h2>
+          <div id="achievements-grid" class="achievements-grid"></div>
+        </div>
+
+        <!-- 6-TAB: SOZLAMALAR -->
+        <div id="tab-settings" class="dash-tab">
+          <h2 class="section-heading">Sozlamalar</h2>
+          <div class="panel-card settings-list">
+            <label class="setting-row">
+              <div>
+                <strong>Mexanik klaviatura ovozi</strong>
+                <p class="muted">Har bir tugma bosilganda yumshoq tovush chiqarish</p>
+              </div>
+              <input type="checkbox" id="set-sound" checked />
+            </label>
+
+            <label class="setting-row">
+              <div>
+                <strong>Qo'llar chizmasini ko'rsatish</strong>
+                <p class="muted">Dars paytida barmoqlar joylashuvini ekranda ko'rsatish</p>
+              </div>
+              <input type="checkbox" id="set-hands" checked />
+            </label>
+
+            <label class="setting-row">
+              <div>
+                <strong>Virtual klaviaturani ko'rsatish</strong>
+                <p class="muted">Pastda yorug'lik bilan yonadigan QWERTY klaviatura</p>
+              </div>
+              <input type="checkbox" id="set-keyboard" checked />
+            </label>
+
+            <label class="setting-row">
+              <div>
+                <strong>Barcha 60 ta darsni qulfdan ochish</strong>
+                <p class="muted">Sinov uchun istalgan baza yoki C++ darsiga darhol kirish</p>
+              </div>
+              <input type="checkbox" id="set-unlock-all" />
+            </label>
+
+            <div class="setting-row danger-row">
+              <div>
+                <strong>Natijalarni tozalash</strong>
+                <p class="muted">Barcha o'tilgan darslar, Xol va statistikani 0 ga qaytarish</p>
+              </div>
+              <button class="btn-danger" id="btn-reset-progress">Tozalash</button>
+            </div>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       3-SAHIFA: DARS OYNASI (TYPINGCLUB USLUBI + QO'LLAR CHIZMASI)
+       ========================================================= -->
+  <section id="view-lesson" class="view">
+    <header class="lesson-topbar">
+      <div class="lesson-top-left">
+        <button class="icon-btn" id="btn-lesson-back" title="Darslar ro'yxatiga qaytish">←</button>
+        <span class="lesson-title-text" id="lesson-title">1. Kirish va qo'l pozitsiyasi</span>
+      </div>
+
+      <!-- Tepada klaviatura, qo'l va ovozni yoqib-o'chirish sozlamalari -->
+      <div class="lesson-top-controls">
+        <button class="icon-btn" id="btn-lesson-restart" title="Darsni qayta boshlash">↻</button>
+        <button class="icon-btn active-tool" id="btn-toggle-kb" title="Klaviaturani ko'rsatish / yashirish">⌨️</button>
+        <button class="icon-btn active-tool" id="btn-toggle-hands" title="Qo'llarni ko'rsatish / yashirish">🖐️</button>
+        <button class="icon-btn active-tool" id="btn-toggle-sound" title="Ovozni yoqish / o'chirish">🔊</button>
+      </div>
+    </header>
+
+    <!-- Dars jarayoni chizig'i -->
+    <div class="lesson-progress-track">
+      <div class="lesson-progress-fill" id="lesson-progress-fill"></div>
+    </div>
+
+    <main class="lesson-stage">
+      <!-- 01-dars uchun Videodarslik bloki -->
+      <div id="lesson-video-box" class="lesson-box hidden">
+        <span class="eyebrow-tag">01-DARS • VIDEODARSLIK</span>
+        <h2>Qaramasdan kod yozishga kirish va qo'l pozitsiyasi</h2>
+
+        <div class="video-frame">
+          <!-- Keyinchalik assets/intro.mp4 qo'shilganda shu video ishlaydi -->
+          <div class="video-player-wrap">
+            <video id="intro-video" class="lesson-video" controls playsinline preload="metadata">
+              <source src="assets/intro.mp4" type="video/mp4" />
+              Brauzeringiz videoni qo'llab-quvvatlamaydi.
+            </video>
+          </div>
+        </div>
+
+        <button class="btn-glow-main" id="btn-finish-video">Tushundim, 2-darsga o'tish →</button>
+      </div>
+
+      <!-- Yangi tugma tanishtiruvi bloki -->
+      <div id="lesson-intro-box" class="lesson-box hidden">
+        <span class="eyebrow-tag">YANGI TUGMA TANISHTIRUVI</span>
+        <div class="intro-prompt">
+          <span id="intro-finger-label">Chap ko'rsatkich barmoq</span> bilan
+          <span class="intro-key-chip" id="intro-key-chip">f</span>
+          tugmasini bosing
+        </div>
+      </div>
+
+      <!-- Asosiy matn terish bloki -->
+      <div id="lesson-typing-box" class="lesson-box hidden">
+        <div class="typing-live-bar">
+          <span>⚡ <strong id="live-wpm">0</strong> WPM</span>
+          <span>🎯 <strong id="live-acc">100</strong>%</span>
+          <span>❌ <strong id="live-errors">0</strong> xato</span>
+        </div>
+        <div class="typing-card" id="typing-display" tabindex="0"></div>
+      </div>
+
+      <!-- Virtual klaviatura + Ustidan 100% shaffof anatomik SVG qo'llar -->
+      <div class="keyboard-stage" id="keyboard-stage">
+        <div class="virtual-keyboard" id="virtual-keyboard"></div>
+
+        <svg id="hands-overlay" class="hands-overlay" viewBox="0 0 820 410" aria-hidden="true">
+          <defs>
+            <linearGradient id="wristFade" x1="0" y1="240" x2="0" y2="408" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="rgba(215, 226, 255, 0.45)" />
+              <stop offset="78%" stop-color="rgba(215, 226, 255, 0.34)" />
+              <stop offset="100%" stop-color="rgba(215, 226, 255, 0.05)" />
+            </linearGradient>
+          </defs>
+
+          <!-- CHAP QO'L (A S D F + Space) -->
+          <g class="hand-outline" fill="none">
+            <path class="hand-wrist" d="M 98,242 C 74,284 66,330 56,374 C 51,392 45,402 40,408" />
+            <path class="hand-wrist" d="M 294,344 C 278,370 264,390 246,408" />
+            <path class="hand-base" d="M 126,228 Q 132,233 138,226 M 166,228 Q 172,233 178,228 M 210,232 Q 216,237 222,234" />
+            <path class="hand-crease" d="M 260,280 C 252,296 248,312 248,324" />
+            <path id="finger-l-pinky" class="finger-path" d="M 98,242 C 102,210 110,176 121,146 C 126,133 142,134 143,148 C 141,175 134,202 126,228" />
+            <path id="finger-l-ring" class="finger-path" d="M 138,226 C 146,196 158,166 172,139 C 178,125 196,126 198,141 C 194,170 180,200 166,228" />
+            <path id="finger-l-middle" class="finger-path" d="M 178,228 C 190,196 208,164 225,134 C 232,120 251,121 253,137 C 246,168 228,200 210,232" />
+            <path id="finger-l-index" class="finger-path" d="M 222,234 C 238,202 260,170 279,140 C 286,126 305,128 306,143 C 296,178 276,216 254,262" />
+            <path id="finger-l-thumb" class="finger-path" d="M 254,262 C 272,248 294,234 314,236 C 328,238 332,254 326,272 C 318,294 306,318 294,344" />
+          </g>
+
+          <!-- O'NG QO'L (J K L ; + Space) -->
+          <g class="hand-outline" fill="none">
+            <path class="hand-wrist" d="M 649,242 C 673,284 681,330 691,374 C 696,392 702,402 707,408" />
+            <path class="hand-wrist" d="M 453,344 C 469,370 483,390 501,408" />
+            <path class="hand-base" d="M 621,228 Q 615,233 609,226 M 581,228 Q 575,233 569,228 M 537,232 Q 531,237 525,234" />
+            <path class="hand-crease" d="M 487,280 C 495,296 499,312 499,324" />
+            <path id="finger-r-thumb" class="finger-path" d="M 493,262 C 475,248 453,234 433,236 C 419,238 415,254 421,272 C 429,294 441,318 453,344" />
+            <path id="finger-r-index" class="finger-path" d="M 525,234 C 509,202 487,170 468,140 C 461,126 442,128 441,143 C 451,178 471,216 493,262" />
+            <path id="finger-r-middle" class="finger-path" d="M 569,228 C 557,196 539,164 522,134 C 515,120 496,121 494,137 C 501,168 519,200 537,232" />
+            <path id="finger-r-ring" class="finger-path" d="M 609,226 C 601,196 589,166 575,139 C 569,125 551,126 549,141 C 553,170 567,200 581,228" />
+            <path id="finger-r-pinky" class="finger-path" d="M 649,242 C 645,210 637,176 626,146 C 621,133 605,134 604,148 C 606,175 613,202 621,228" />
+          </g>
+        </svg>
+      </div>
+    </main>
+
+    <!-- Pastki navigatsiya -->
+    <footer class="lesson-bottombar">
+      <button class="btn-ghost" id="btn-prev-lesson">← Oldingi</button>
+      <div class="finger-hint" id="finger-hint">Barmoqlarni F va J tugmalariga qo'ying</div>
+      <button class="btn-ghost" id="btn-next-lesson">O'tkazib yuborish →</button>
+    </footer>
+
+    <!-- Dars yakuni natija oynasi -->
+    <div id="lesson-result-modal" class="modal-overlay hidden">
+      <div class="modal-card result-card">
+        <div class="res-stars" id="res-stars">★★★★★</div>
+        <h2 id="res-title">Ajoyib natija!</h2>
+        <p class="muted" id="res-subtitle">Keyingi dars muvaffaqiyatli ochildi.</p>
+
+        <div class="res-stats">
+          <div class="res-box">
+            <span>Tezlik</span>
+            <strong id="res-wpm">0 WPM</strong>
+          </div>
+          <div class="res-box">
+            <span>Aniqlik</span>
+            <strong id="res-acc">0%</strong>
+          </div>
+          <div class="res-box">
+            <span>Olingan Xol</span>
+            <strong id="res-xp">+0</strong>
+          </div>
+        </div>
+
+        <div class="res-actions">
+          <button class="btn-ghost" id="btn-res-dash">Darslarga qaytish</button>
+          <button class="btn-outline-cyan" id="btn-res-retry">↻ Qayta urinish</button>
+          <button class="btn-glow-main" id="btn-res-next">Keyingi dars →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       KIRISH / PROFIL OYNASI (LOCALSTORAGE)
+       ========================================================= -->
+  <div id="auth-modal" class="modal-overlay hidden">
+    <div class="modal-card auth-card">
+      <button class="modal-close" id="btn-auth-close">✕</button>
+      <div class="brand-logo center-logo">
+        <span class="brand-text">TYPECODE</span>
+        <span class="brand-icon">&lt;&gt;</span>
+      </div>
+      <h3>Profil yaratish / Kirish</h3>
+      <p class="muted">Ismingizni kiriting — barcha darslaringiz va natijalaringiz brauzeringizda saqlanib boradi.</p>
+      <input type="text" id="auth-name-input" class="neon-input" placeholder="Masalan: Bobur" maxlength="24" />
+      <button class="btn-glow-main full-w" id="btn-auth-save">Saqlash va davom etish</button>
+    </div>
+  </div>
+
+  <!-- Darslar bazasi va asosiy dastur kodi -->
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
